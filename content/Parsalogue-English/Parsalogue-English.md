@@ -16,6 +16,7 @@ Written Thoughts of Parsa Aghasi
 
 ## Notes
 
+- [[i-hate-spectra|I hate spectra – at least the common interpretation]]
 - [[The World Within – An Extract From My Personal Journal]]
 - [[Values]]
 - [[Circulation - an unnoticed delicacy(2)|Circulation: an unnoticed delicacy(2)]]
