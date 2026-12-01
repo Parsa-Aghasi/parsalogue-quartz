@@ -12,9 +12,11 @@ cssclasses:
   - hide-folder-list
 ---
 
-Written Thoughts of Parsa Aghasi
+External Manifestation of the World Within – Parsa Aghasi
 
-## Notes
+<span id="notes"></span>
+
+## Writings
 
 - [[i-hate-spectra|I hate spectra – at least the common interpretation]]
 - [[The World Within – An Extract From My Personal Journal]]

@@ -63,6 +63,7 @@ plugins:
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+      foldHeadings: false
     order: 30
   - source: github:quartz-community/github-flavored-markdown
     enabled: true
@@ -264,7 +265,8 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/Parsa-Aghasi/parsalogue
+        GitHub profile: https://github.com/Parsa-Aghasi
+        Site source: https://github.com/Parsa-Aghasi/parsalogue-quartz
         RSS: https://parsalogue.com/rss.xml
   - source: github:quartz-community/recent-notes
     enabled: true

@@ -33,6 +33,7 @@ import MobileOnly from "../../components/MobileOnly"
 import DesktopOnly from "../../components/DesktopOnly"
 import ConditionalRender from "../../components/ConditionalRender"
 import EchoThread from "../../components/EchoThread"
+import ProfilePageTitle from "../../components/ProfilePageTitle"
 
 const CONFIG_YAML_PATH = path.join(process.cwd(), "quartz.config.yaml")
 const DEFAULT_CONFIG_YAML_PATH = path.join(process.cwd(), "quartz.config.default.yaml")
@@ -791,6 +792,10 @@ export function buildLayoutForEntries(
       )
     } else {
       component = reg.component as QuartzComponent
+    }
+
+    if (name === "page-title") {
+      component = ProfilePageTitle(component)
     }
 
     if (name === "recent-notes") {

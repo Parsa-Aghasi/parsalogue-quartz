@@ -120,6 +120,45 @@ body[data-slug="parsalogue-english/i-hate-spectra"] {
   color: var(--tertiary);
 }
 
+.profile-links {
+  display: flex;
+  gap: 0.25rem;
+  margin-block-start: 0.25rem;
+}
+
+.profile-links a {
+  align-items: center;
+  color: var(--darkgray);
+  display: inline-flex;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  transition: color 150ms ease;
+}
+
+.profile-links a:hover,
+.profile-links a:focus-visible {
+  color: var(--secondary);
+}
+
+.profile-links svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.profile-monogram {
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-links a {
+    transition: none;
+  }
+}
+
 blockquote {
   direction: rtl;
   text-align: right;
@@ -771,9 +810,16 @@ hr {
     width: 100%;
   }
 
+  .page > #quartz-body .sidebar.left .profile-title {
+    order: 1;
+  }
+
+  .page > #quartz-body .sidebar.left .profile-links {
+    justify-content: center;
+  }
+
   .page > #quartz-body .sidebar.left .page-title {
     font-size: 1.45rem;
-    order: 1;
     text-align: center;
   }
 
@@ -971,9 +1017,16 @@ hr {
     width: 100%;
   }
 
+  .page > #quartz-body .sidebar.left .profile-title {
+    order: 1;
+  }
+
+  .page > #quartz-body .sidebar.left .profile-links {
+    justify-content: center;
+  }
+
   .page > #quartz-body .sidebar.left .page-title {
     font-size: 1.45rem;
-    order: 1;
     text-align: center;
   }
 
