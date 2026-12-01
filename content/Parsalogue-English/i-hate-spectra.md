@@ -1,6 +1,6 @@
 ---
 title: I hate spectra – at least the common interpretation
-description: An article about what gets lost when we put things on a single spectrum, from personality and operating systems to vectors and dimensionality reduction.
+description: Linear algebraic interpretation of spectra in day to day speech. Presents spectra as lower dimensional representation of a high-dimensional space. Presents left-wing vs right-wing as a orthogonal projection onto a difference vector
 date: 2026-12-01
 rss: true
 lang: en
@@ -29,7 +29,7 @@ First of all, forcing everything onto a line can bias our minds. Many consider s
 [^motamem_catell]: I got the idea of this example from motamem.org([+](https://motamem.org/%d8%aa%d9%81%d8%a7%d9%88%d8%aa-%d8%ae%d8%ac%d8%a7%d9%84%d8%aa%db%8c-%d8%a8%d9%88%d8%af%d9%86-%d9%88-%d8%af%d8%b1%d9%88%d9%86%da%af%d8%b1%d8%a7%db%8c%db%8c-%da%86%db%8c%d8%b3%d8%aa/)).
 
 
-<img src="../parsalogue-english/media/i-hate-spectra/social-boldness.png" alt="A two-dimensional plot of extraversion and social boldness" loading="lazy">
+<video controls playsinline preload="none" poster="../parsalogue-english/media/i-hate-spectra/social-boldness.png" src="../parsalogue-english/media/i-hate-spectra/social-boldness.mp4" aria-label="A two-dimensional plot of extraversion and social boldness"></video>
 
 # MacOSness
 What about the MacOS vs Linux vs Windows example? I wouldn't say our friend necessarily triggered an apocalypse, or that he bamboozled us into buying NFTs when he made that comparison. But things would immediately go sideways if our conversation had a more delicate nature. Introversion/extraversion, and shyness/social boldness are atomised characteristics. You don't need to reduce them to finer entities to study them. You can easily compare a person's social boldness to another. If you make a video game with an attribute screen for its characters, you can easily change a character's warmth(i.e. quality of being introverted or extraverted) independent of their social boldness. But can you modify an operating system's Linuxness? What about MacOSness? This hypothetical spectrum that we made, on one end MacOS on the other Linux and in the middle windows, doesn't seem like an atomised characteristic. MacOS is a collection of various characteristics. So are Linux and Windows. Many characteristics change simultaneously along MacOS/Linux dimension. Therefore, the way we're model the world around us may not be able to represent certain things. 
@@ -165,6 +165,8 @@ The length of collapsed vectors show the degree to which the original vectors al
 The same goes for right-wingedness/left-wingedness. Politicians live on a high-dimensional space preferably composed of atomised independent dimensions. A group of politicians are referred to as right and another group as left cuz french revolted blah blah royalties, anti royalties blah blah blah. Nowadays *the left politician* and *the right politician* are archetypes. The right-left spectrum is a simplified representation of the high-dimensional space of politicians. It's like peeking through a keyhole inside a room trying to find out what's inside. When you use right-left to describe a politician you are measuring them alongside right-left vector in the original high-dimensional vector space.
 
 # Mathematicians' voodoo – Inner Product Spaces & Orthogonal Projection
-To be continued
+<span class="article-continuation">To be continued</span>
 
-To be continued
+Post Script:
+
+I made all the math animations by Manim. The same tool 3b1b uses to make his videos(well I use Manim Coomunity Edition, but Grant Sanderson uses his own original manim library). The math animations, however, lacked something. They didn't convey the same reverence that 3b1b videos did. An aspect was missing. The obvious thing to do was to pause and ponder why? I come to the conclusion that a major difference was absence of music. Maybe go back to the maths animations, but this time listen to [3b1b songs](https://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u?si=3TeAlreHRy6wDEj6v2F8og). I could feel the awe only when the animations got paired with the music.

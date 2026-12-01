@@ -1,6 +1,21 @@
 @use "./variables.scss" as *;
 @use "./echothread.scss";
 
+body[data-slug="parsalogue-english/i-hate-spectra"] {
+  .footnotes > hr,
+  .footnotes > h2::after {
+    display: none;
+  }
+}
+
+.article-continuation {
+  color: #b42328;
+}
+
+:root[saved-theme="dark"] .article-continuation {
+  color: #ff777b;
+}
+
 @font-face {
   font-family: "Vazirmatn";
   src: url("./static/Vazirmatn[wght].woff2") format("woff2-variations");
